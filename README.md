@@ -4,6 +4,8 @@ An add-on aircraft for Aerofly FS 4 by max3max.
 
 The Cessna 404 Titan is a twin-engine commuter and freight aircraft of 1976, with two turbocharged Continental GTSIO-520-M engines of 375 hp each and three-bladed, full-feathering propellers. It carries up to ten people. This add-on has an analog cockpit: round dial instruments, classic radios and an autopilot with flight director. There is no GPS on the panel; a moving map is on the tablet.
 
+![Alpine Ridge livery over the mountains](screenshots/outside4.jpg)
+
 ## Features
 
 **Cockpit**
@@ -17,6 +19,7 @@ The Cessna 404 Titan is a twin-engine commuter and freight aircraft of 1976, wit
 - Checklists for twelve phases of flight
 - Moving map with airports, VOR and NDB stations and the route set in Aerofly
 - Control panel for failures
+- You can find it behind pilot's left armrest
 
 **Failures**
 - Switch failures on and off yourself, or let them come at random
@@ -27,6 +30,14 @@ The Cessna 404 Titan is a twin-engine commuter and freight aircraft of 1976, wit
 - Eight liveries: Standard, Red White, Black Gold, Sunset Arcs, Alpine Ridge, Safari Chevron, Retro Stripes and Ocean Wave
 - Cabin with passenger views
 - Its own engine, propeller and cockpit sounds
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Retro Stripes livery](screenshots/outside3.jpg) Retro Stripes livery | ![Black Gold livery](screenshots/outside5.jpg) Black Gold livery |
+| ![Cockpit by day](screenshots/inside_day3.jpg) Cockpit by day | ![Cockpit at night](screenshots/inside_night1.jpg) Cockpit at night |
+| ![Tablet with the engine failures page](screenshots/inside_tablet1.jpg) Tablet: engine failures | |
 
 ## Pilot's manual
 
@@ -44,6 +55,4 @@ To update, delete the old `c404` folder first, then unpack the new one. To remov
 ## Good to know
 
 - Performance figures are those of this simulation and are approximate.
-- Ice build-up is not modelled.
-- For flight simulation only. Not to be used for the operation of a real aircraft.
 - This is an unofficial add-on, not affiliated with or endorsed by Textron Aviation (Cessna) or IPACS (Aerofly).
