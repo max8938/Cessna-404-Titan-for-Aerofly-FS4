@@ -37,8 +37,9 @@ The Cessna 404 Titan is a twin-engine commuter and freight aircraft of 1976, wit
 | | |
 |---|---|
 | ![Retro Stripes livery](screenshots/outside3.jpg) Retro Stripes livery | ![Black Gold livery](screenshots/outside5.jpg) Black Gold livery |
-| ![Cockpit by day](screenshots/inside_day3.jpg) Cockpit by day | ![Cockpit at night](screenshots/inside_night1.jpg) Cockpit at night |
-| ![Tablet with the engine failures page](screenshots/inside_tablet1.jpg) Tablet: engine failures | |
+| ![Cockpit by day](screenshots/inside_day3.jpg) Cockpit by day | ![Cockpit at night](screenshots/improved cockpit lighting.jpg) Cockpit at night |
+| ![Tablet with the engine failures page](screenshots/inside_tablet1.jpg) Tablet: engine failures | 
+| ![Weather radar](screenshots/weather radar.jpg) Weather radar | 
 
 ## Pilot's manual
 
