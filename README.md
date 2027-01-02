@@ -14,6 +14,7 @@ The Cessna 404 Titan is a twin-engine commuter and freight aircraft of 1976, wit
 - Autopilot and flight director in the manner of the Cessna 400B
 - Working electrical switches and circuit breakers, fuel selectors with crossfeed, and elevator, aileron and rudder trim
 - Night lighting with dimmers for each group of panel lights, flood lights and dome lamps
+- Weather radar with random weather pattern creation and storm effects on the plane (so try not flying into one)
 
 **Tablet**
 - Checklists for twelve phases of flight
